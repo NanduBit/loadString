@@ -1,6 +1,12 @@
 ![20250821_1716_Sleek LoadString Banner_simple_compose_01k3675a5aey7aejb6q20f9mzd~2](https://github.com/user-attachments/assets/136bd6c4-9a0a-4795-8015-cb251faadc1b)
 
 <h1 align="center">💉 loadstring</h1>
+<p align="center">
+  <a href="https://www.npmjs.com/package/loadstring">
+    <img src="https://nodei.co/npm/loadstring.svg" alt="NPM">
+  </a>
+</p>
+
 
 A lightweight Node.js utility to execute JavaScript from strings or remote URLs — inspired by Lua's `loadstring()`.
 
