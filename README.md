@@ -1,9 +1,9 @@
-![20250821_1716_Sleek LoadString Banner_simple_compose_01k3675a5aey7aejb6q20f9mzd~2](https://github.com/user-attachments/assets/136bd6c4-9a0a-4795-8015-cb251faadc1b)
 
 <h1 align="center">💉 loadstring</h1>
 <p align="center">
   <a href="https://www.npmjs.com/package/loadstring">
-    <img src="https://nodei.co/npm/loadstring.svg" alt="NPM">
+    <img src="https://nodei.co/npm/loadstring.svg" alt="NPM"><br><br>
+    <img src="https://img.shields.io/npm/dm/loadstring?style=flat&logo=npm&label=monthly%20downloads" alt="NPM">
   </a>
 </p>
 
